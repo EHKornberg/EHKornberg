@@ -2,7 +2,7 @@
 
 Product Development & AI Automation Lead at Ascent Consumer Products, the maker of SinuCleanse.
 
-I'm not a software engineer and have never written code. I run a team of AI agents on Grok Bot that handle real daily work at a multi-million-dollar consumer health company that sells to major retailers and Amazon.
+I'm not a software engineer and have never written code. I run a team of AI agents on Grok Bot that handle real daily work at a multi-million-dollar consumer health company that sells to major retailers and Amazon. Ascent is an established, traditional business, and I'm leading its transition to an AI-first company. This isn't a startup built around AI from day one. It's a real company changing how it works while orders keep shipping.
 
 We measured what that's worth. An audit of the bots' work estimates they handle about 62 hours a week of routine work, roughly 1.5 full-time roles. Hiring people to do those jobs would cost about $200K a year.
 
