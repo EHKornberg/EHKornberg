@@ -22,9 +22,10 @@ Ascent is an established, multi-million-dollar consumer health company that sell
 
 ## Guardrails
 
-- Nothing hard to undo happens without my yes: messages to customers or vendors, payments, purchases, account changes, or Amazon listing and price changes. Outgoing mail is drafted first.
+- Nothing hard to undo happens without my yes: messages to customers or vendors, payments, purchases, account changes, or Amazon listing and price changes. Outgoing mail is drafted for my approval or follows a standing rule I've set.
 - One bot per job, each with only the access it needs, read-only where that's enough.
 - A shared company knowledge base is the single source of truth. Every change to it is reviewed as it lands, and I'm pulled in when a rule changes or something conflicts.
+- No dependence on one AI model. The processes live in written playbooks and a shared knowledge base, not inside a model, so the work gets done no matter which model runs it or which AI tool I use. Most businesses that adopt AI are one model change away from breaking. We aren't.
 - Work and personal data stay separate.
 - I tune how often bots run. Switching the inbox bot from constant checking to waking on new mail cut its runs from about 1,500 a week to around 100.
 
