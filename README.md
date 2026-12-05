@@ -6,6 +6,19 @@ I'm not a software engineer and have never written code. I run a team of AI agen
 
 We measured what that's worth. An audit of the bots' work estimates they handle about 62 hours a week of routine work, roughly 1.5 full-time roles. Hiring people to do those jobs would cost about $200K a year.
 
+## By the numbers
+
+- Since September the bots have processed 1,000+ purchase orders worth $5M+ across 15 retail and wholesale partners, and built 160+ order workbooks.
+- My daily workload at Ascent went from about 8–9 hours to about 1.
+- 11 specialist bots plus Claude, running on 30+ written playbooks the bots mostly wrote themselves from my instructions.
+
+## What I'm proudest of
+
+- **Several AIs, different permissions.** Grok Bot and Claude can request Amazon changes, which go live only after my yes. ChatGPT stays read-only.
+- **AI checking AI.** One bot reviews every change Claude makes to our company knowledge base and flags anything risky.
+- **Cutting waste.** I switched my inbox bot from constant checking to waking only when new mail arrives, which cut its runs from about 1,500 a week to around 100.
+- **A bot in live meetings.** Chief of Staff joins calls, answers questions in the chat, and fact-checks numbers in real time.
+
 ## My bot team
 
 - **Chief of Staff** coordinates the other bots, joins meetings, and pulls me in for decisions.
