@@ -30,6 +30,6 @@ Ascent is an established, multi-million-dollar consumer health company that sell
 
 ## Where this is going
 
-The goal is a company that runs and improves itself: routine work happens without me, and every correction I make becomes a written rule. Next is a single company database to replace spreadsheets, and a planned data layer between our systems and the AI. Instead of each bot connecting to each system directly, every request would go through one controlled gateway that decides what each bot is allowed to see and do, keeps credentials out of the bots' hands, and logs every action. If a bot makes a mistake or a tool changes, the damage stays contained and any piece can be swapped out without breaking the rest.
+The goal is a company that runs and improves itself: routine work happens without me, and every correction I make becomes a written rule. Next is a single company database to replace spreadsheets, and a planned data layer between our systems and the AI. Instead of each bot connecting to each system directly, every request would go through one controlled gateway that decides what each bot is allowed to see and do. If a bot makes a mistake or a tool changes, the damage stays contained and any piece can be swapped out without breaking the rest.
 
 Happy to walk through the system live on a call. Find me on X: [@EthanKornb13096](https://x.com/EthanKornb13096)
