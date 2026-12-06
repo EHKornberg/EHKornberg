@@ -20,12 +20,21 @@ Ascent is an established, multi-million-dollar consumer health company that sell
 - **Work Email** wakes only when new mail arrives and surfaces what needs me.
 - **CTO** and **Automator** keep the automations running, build new single-job bots, and keep usage efficient.
 
+## Architecture
+
+File structure over agent sprawl. The know-how lives in a version-controlled knowledge base of plain files: company context, one playbook per process, reference data, and a decision log. The agents are thin layers that read from it and write lessons back to it.
+
+- **Context engineering, not prompt hacking.** Each bot loads only the files it needs for the job.
+- **Model-agnostic.** Because the knowledge lives in files, not inside a model, any capable model can run the work.
+- **Self-improving.** Corrections become new or updated playbooks, so the system gets better every week.
+- **Human-in-the-loop.** The bots run agentic workflows end to end, and I approve anything consequential.
+
 ## Guardrails
 
 - Nothing hard to undo happens without my yes: messages to customers or vendors, payments, purchases, account changes, or Amazon listing and price changes. Outgoing mail is drafted for my approval or follows a standing rule I've set.
 - One bot per job, each with only the access it needs, read-only where that's enough.
 - A shared company knowledge base is the single source of truth. Every change to it is reviewed as it lands, and I'm pulled in when a rule changes or something conflicts.
-- No dependence on one AI model. The processes live in written playbooks and a shared knowledge base, not inside a model, so the work gets done no matter which model runs it or which AI tool I use. Most businesses that adopt AI are one model change away from breaking. We aren't.
+- No vendor lock-in. Most businesses that adopt AI are one model change away from breaking. We aren't.
 - Work and personal data stay separate.
 - I tune how often bots run. Switching the inbox bot from constant checking to waking on new mail cut its runs from about 1,500 a week to around 100.
 
